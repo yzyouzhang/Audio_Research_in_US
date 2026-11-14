@@ -1,6 +1,6 @@
 # Audio\_Research\_in\_US
 
-This list focuses on professors at U.S. universities who specialize in **speech, music, audio, acoustics signal processing, and machine learning**. It is intended for students interested in applying for research assistantships (RA), Ph.D. programs, or postdoctoral positions in audio research. The links provided are their personal/lab website.
+This list focuses on professors at U.S. universities who specialize in **speech, music, audio, acoustics signal processing, auditory perception, machine learning, and related fields**. It is intended for students interested in applying for research assistantships (RA), Ph.D. programs, or postdoctoral positions in audio research. The links provided are their personal/lab website.
 
 
 
@@ -10,7 +10,9 @@ This list focuses on professors at U.S. universities who specialize in **speech,
 | Gopala Krishna Anumanchipalli   | UCB                    | [Link](https://www2.eecs.berkeley.edu/Faculty/Homepages/gopala.html) |
 | Zhiyao Duan                     | UR                     | [Link](https://labsites.rochester.edu/air/index.html)     |
 | Mark Bocko                      | UR                     | [Link](https://www.hajim.rochester.edu/ece/people/faculty/bocko_mark/index.html) |
+| Brian Kulis | BU | [Link](https://people.bu.edu/bkulis/) |
 | James Glass                     | MIT                    | [Link](https://www.csail.mit.edu/person/jim-glass)       |
+| Josh McDermott | MIT | [Link](https://web.mit.edu/jhm/www/) |
 | Anna Huang | MIT | [Link](https://czhuang.github.io/) | 
 | Mark Rau | MIT | [Link](https://mta.mit.edu/person/mark-rau) |
 | Paris Smaragdis                 | MIT                   | [Link](https://paris.cs.illinois.edu/)                    |
@@ -20,8 +22,16 @@ This list focuses on professors at U.S. universities who specialize in **speech,
 | J. Stephen Downie               | UIUC                   | [Link](https://ischool.illinois.edu/people/j-stephen-downie)   |
 | Dilek Hakkani-Tür               | UIUC                   | [Link](https://siebelschool.illinois.edu/about/people/faculty/dilek) |
 | Jialu Li    |    UArizona | [Link](https://sites.google.com/view/jialuli/) |
-| Andrew Singer                   | StonyBrook                   | [Link](https://acsinger.ece.illinois.edu/)               |
 | Ryan M Corey | UIC | [Link](https://ece.uic.edu/profiles/corey-ryan/) |
+| Andrew Singer                   | StonyBrook                   | [Link](https://acsinger.ece.illinois.edu/)               |
+| Bryan Pardo                     | StonyBrook           | [Link](https://bryan-pardo.github.io/)                   |
+| Mark Cartwright                 | NJIT                   | [Link](https://markcartwright.com/)                      |
+| Juan Pablo Bello                | NYU                    | [Link](https://engineering.nyu.edu/faculty/juan-pablo-bello) |
+| Brian McFee | NYU | [Link](https://brianmcfee.net/) |
+| Magdalena Fuentes               | NYU                    | [Link](https://steinhardt.nyu.edu/people/magdalena-fuentes) |
+| Agnieszka Roginska | NYU | [Link](https://steinhardt.nyu.edu/people/agnieszka-roginska) |
+| Kyunghyun Cho                   | NYU                    | [Link](https://kyunghyuncho.me/)                          |
+| Bashima Islam | UMass | [Link](https://bashimaislam.com/) | 
 | Julius Smith | Stanford | [Link](https://ccrma.stanford.edu/~jos/) |
 | Malcolm Slaney | Stanford | [Link](https://music.stanford.edu/people/malcolm-slaney) |
 | John Thickstun | Cornell | [Link](https://johnthickstun.com/) |
@@ -32,8 +42,6 @@ This list focuses on professors at U.S. universities who specialize in **speech,
 | Shyamnath Gollakota                      | UW                    | [Link](https://homes.cs.washington.edu/~gshyam/)                  |
 | Yi Shen                         | UW                     | [Link](https://sphsc.washington.edu/content/yi-shen)      |
 | Donald Williamson               | OSU                    | [Link](https://the-aspire-group.github.io/index.html)    |
-| Mark Cartwright                 | NJIT                   | [Link](https://markcartwright.com/)                      |
-| Bryan Pardo                     | Northwestern           | [Link](https://bryan-pardo.github.io/)                   |
 | Shlomo Dubnov                   | UCSD                   | [Link](https://music-cms.ucsd.edu/people/faculty/regular_faculty/shlomo-dubnov/index.html)                                 |
 | Julian McAuley                  | UCSD                   | [Link](https://cseweb.ucsd.edu/~jmcauley/)               |
 | Taylor Berg-Kirkpatrick         | UCSD                   | [Link](https://cseweb.ucsd.edu/~tberg/)                  |
@@ -59,11 +67,7 @@ This list focuses on professors at U.S. universities who specialize in **speech,
 | Chris Donahue                   | CMU                    | [Link](https://chrisdonahue.com/)                         |
 | Roger B. Dannenberg             | CMU                    | [Link](https://www.cs.cmu.edu/~rbd/)                      |
 | Gopala Krishna Anumanchipalli  | UC Berkeley                    | [Link](https://www2.eecs.berkeley.edu/Faculty/Homepages/gopala.html)                      |
-| Juan Pablo Bello                | NYU                    | [Link](https://engineering.nyu.edu/faculty/juan-pablo-bello) |
-| Brian McFee | NYU | [Link](https://brianmcfee.net/) |
-| Magdalena Fuentes               | NYU                    | [Link](https://steinhardt.nyu.edu/people/magdalena-fuentes) |
-| Agnieszka Roginska | NYU | [Link](https://steinhardt.nyu.edu/people/agnieszka-roginska) |
-| Kyunghyun Cho                   | NYU                    | [Link](https://kyunghyuncho.me/)                          |
+| Gašper Beguš | UC Berkeley  | [Link](https://www.gasperbegus.com/)|
 | Kyla McMullen                   | UF                     | [Link](https://kylamcmullen.com/)                         |
 | Shrikanth (Shri) Narayanan      | USC                    | [Link](https://sail.usc.edu/people/shri.html)              |
 | Karen Livescu                   | TTIC                   | [Link](https://home.ttic.edu/~klivescu/)                   |
@@ -75,6 +79,8 @@ This list focuses on professors at U.S. universities who specialize in **speech,
 | Nima Mesgarani                  | Columbia               | [Link](http://nima.ee.columbia.edu/)                       |
 | Larry Heck                | GeorgiaTech               | [Link](https://larryheck.github.io/)                       |
 | Alexander Lerch                | GeorgiaTech               | [Link](https://www.alexanderlerch.com/)                       |
+| David V. Anderson | GeorgiaTech | [Link](https://dvanderson.net/) |
 | Chin-Hui Lee | GeorgiaTech               | [Link](https://chl.ece.gatech.edu/)                       |
 | Henrik von Coler | GeorgiaTech               | [Link](https://music.gatech.edu/people/henrik-von-coler)                       |
 | Weiran Wang | UIowa | [Link](https://weiranwang19.github.io/) |
+| Ashley (Ye) Gao | William & Mary | [Link](https://lindagaw.github.io/) | 
