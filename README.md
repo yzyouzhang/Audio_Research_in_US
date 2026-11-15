@@ -1,13 +1,13 @@
-# Audio\_Research\_in\_US
+# Audio Research in the US: Professors in Speech, Music & Audio AI
 
-This list focuses on professors at U.S. universities who specialize in **speech, music, audio, acoustics signal processing, auditory perception, machine learning, and related fields**. It is intended for students interested in applying for research assistantships (RA), Ph.D. programs, or postdoctoral positions in audio research. The links provided are their personal/lab website. The research keywords are a rough guide to help tell professors apart, not a complete description of their work.
+A curated list of professors at U.S. universities working on speech, music, audio, acoustics, signal processing, auditory perception, machine learning, and related areas, for students seeking RA, Ph.D., or postdoctoral positions in audio research. Links point to each professor's personal or lab website.
+
+The research keywords are a rough guide to help tell professors apart, not a complete description of their work.
 
 
 
 | Professor | Institution | Research Keywords (summarized by AI) | Link |
 |-----------|-------------|-------------------|------|
-| Abeer Alwan | UCLA | Speech production & perception modeling; children's speech; noise-robust ASR | [Link](https://www.seas.ucla.edu/spapl/index.html) |
-| Gopala Krishna Anumanchipalli | UCB | Speech neuroprostheses; articulatory speech modeling; speech synthesis | [Link](https://www2.eecs.berkeley.edu/Faculty/Homepages/gopala.html) |
 | Zhiyao Duan | UR | Music information retrieval; speech processing; audio-visual & spatial audio | [Link](https://labsites.rochester.edu/air/index.html) |
 | Mark Bocko | UR | Musical acoustics; flat-panel loudspeakers; audio signal processing | [Link](https://www.hajim.rochester.edu/ece/people/faculty/bocko_mark/index.html) |
 | Brian Kulis | BU | Machine learning; audio & music generation; keyword spotting | [Link](https://people.bu.edu/bkulis/) |
@@ -42,6 +42,7 @@ This list focuses on professors at U.S. universities who specialize in **speech,
 | Shyamnath Gollakota | UW | Hearables & augmented hearing; acoustic sensing; mobile health | [Link](https://homes.cs.washington.edu/~gshyam/) |
 | Yi Shen | UW | Psychoacoustics; hearing loss & speech perception; hearing aids | [Link](https://sphsc.washington.edu/content/yi-shen) |
 | Donald Williamson | OSU | Speech enhancement; speech quality assessment; privacy in speech technology | [Link](https://the-aspire-group.github.io/index.html) |
+| Abeer Alwan | UCLA | Speech production & perception modeling; children's speech; noise-robust ASR | [Link](https://www.seas.ucla.edu/spapl/index.html) |
 | Shlomo Dubnov | UCSD | Computer music; machine improvisation; generative music models | [Link](https://music-cms.ucsd.edu/people/faculty/regular_faculty/shlomo-dubnov/index.html) |
 | Julian McAuley | UCSD | Music generation; music understanding; recommender systems | [Link](https://cseweb.ucsd.edu/~jmcauley/) |
 | Taylor Berg-Kirkpatrick | UCSD | NLP; music generation & transcription; audio-language models | [Link](https://cseweb.ucsd.edu/~tberg/) |
