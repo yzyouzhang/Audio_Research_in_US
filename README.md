@@ -10,6 +10,7 @@ The research keywords are a rough guide to help tell professors apart, not a com
 |-----------|-------------|-------------------|------|
 | Zhiyao Duan | UR | Music information retrieval; speech processing; audio-visual & spatial audio | [Link](https://labsites.rochester.edu/air/index.html) |
 | Mark Bocko | UR | Musical acoustics; flat-panel loudspeakers; audio signal processing | [Link](https://www.hajim.rochester.edu/ece/people/faculty/bocko_mark/index.html) |
+| Samuel Norman-Haignere | UR | Auditory neuroscience; speech & music in auditory cortex; temporal integration | [Link](https://www.urmc.rochester.edu/labs/computational-neuroscience-audition) |
 | Brian Kulis | BU | Machine learning; audio & music generation; keyword spotting | [Link](https://people.bu.edu/bkulis/) |
 | James Glass | MIT | Spoken language understanding; self-supervised speech; audio-visual learning | [Link](https://www.csail.mit.edu/person/jim-glass) |
 | Josh McDermott | MIT | Auditory perception; computational models of hearing; auditory neuroscience | [Link](https://web.mit.edu/jhm/www/) |
