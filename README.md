@@ -23,6 +23,7 @@ The research keywords are a rough guide to help tell professors apart, not a com
 | J. Stephen Downie | UIUC | Music information retrieval; MIR evaluation (MIREX); music digital libraries | [Link](https://ischool.illinois.edu/people/j-stephen-downie) |
 | Dilek Hakkani-Tür | UIUC | Conversational AI; spoken dialogue systems; spoken language understanding | [Link](https://siebelschool.illinois.edu/about/people/faculty/dilek) |
 | Jialu Li | UArizona | Child & infant speech; speech for healthcare & education; autism screening | [Link](https://sites.google.com/view/jialuli/) |
+| Visar Berisha | ASU | Clinical speech analytics; speech biomarkers for health; AI & statistical signal processing | [Link](https://search.asu.edu/profile/226165) |
 | Ryan M Corey | UIC | Hearing aids & assistive listening; microphone arrays; spatial audio processing | [Link](https://ece.uic.edu/profiles/corey-ryan/) |
 | Andrew Singer | StonyBrook | Statistical signal processing; underwater acoustic communication; ML for signal processing | [Link](https://acsinger.ece.illinois.edu/) |
 | Bryan Pardo | StonyBrook | Source separation; audio generation & editing tools; human-centered audio interfaces | [Link](https://bryan-pardo.github.io/) |
